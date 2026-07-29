@@ -1,4 +1,4 @@
-# 🚀 Proyecto 03 - API REST con n8n
+# 🚀 Proyecto - API REST con n8n
 
 ![n8n](https://img.shields.io/badge/n8n-Automatización-FF6D5A?style=for-the-badge&logo=n8n)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -138,19 +138,22 @@ GET http://localhost:5678/webhook/usuario?username=Bret
 
 ## Workflow
 
-> Agregar captura del flujo completo.
+> <img width="1707" height="466" alt="image" src="https://github.com/user-attachments/assets/346c3356-5032-425d-8c9c-f9258b519246" />
+
 
 ---
 
 ## Ejecución exitosa
 
-> Agregar captura con todos los nodos en verde.
+<img width="1347" height="381" alt="image" src="https://github.com/user-attachments/assets/0d4c1357-07e5-4a0f-839d-45a0e5b43006" />
+
 
 ---
 
 ## Respuesta del Webhook
 
-> Agregar captura del JSON devuelto.
+<img width="1163" height="270" alt="image" src="https://github.com/user-attachments/assets/fbbf2419-a477-48b0-8b84-ae67877a9e9c" />
+
 
 ---
 
